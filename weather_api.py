@@ -6,7 +6,10 @@ from pydantic import BaseModel, Field
 
 load_dotenv()
 
-API_URL = os.getenv("API_URL")
+API_URL = os.getenv(
+    "API_URL",
+    "https://api.open-meteo.com/v1/forecast"
+)
 
 
 # Pydantic model
